@@ -1,0 +1,20 @@
+src/
+├── main.rs              ← entry point
+├── database/
+│   └── mod.rs           ← MongoDB connection
+├── models/
+│   ├── mod.rs           ← module declaration
+│   └── user.rs          ← data structures
+├── handlers/
+│   ├── mod.rs           ← module declaration
+│   └── auth.rs          ← business logic
+└── routes/
+    ├── mod.rs           ← module declaration
+    └── auth.rs          ← URL mapping
+
+
+
+
+
+
+
